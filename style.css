@@ -1,0 +1,129 @@
+/* ---- ESTILO GENERAL ---- */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #eef3f9;
+  margin: 0;
+  color: #222;
+}
+
+/* ---- CABECERA ---- */
+header {
+  background: linear-gradient(90deg, #003366, #0059b3);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ---- NAVEGACIÓN ---- */
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: #004080;
+  padding: 10px;
+}
+
+nav button {
+  background: white;
+  color: #004080;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav button:hover {
+  background: #cce0ff;
+}
+
+/* ---- SECCIONES ---- */
+main {
+  max-width: 950px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+}
+
+.seccion {
+  display: none;
+  animation: fade 0.5s ease-in-out;
+}
+
+.seccion.activa {
+  display: block;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+h2 {
+  color: #003366;
+  border-bottom: 2px solid #0059b3;
+  padding-bottom: 5px;
+}
+
+.card {
+  background: #f5f9ff;
+  border-left: 5px solid #0059b3;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.info-lista li {
+  margin: 10px 0;
+}
+
+/* ---- FORMULARIOS ---- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+button {
+  background: #0059b3;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #003d80;
+}
+
+.retro {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+/* ---- PIE DE PÁGINA ---- */
+footer {
+  text-align: center;
+  background: #003366;
+  color: white;
+  padding: 15px;
+  margin-top: 30px;
+  font-size: 0.9em;
+}

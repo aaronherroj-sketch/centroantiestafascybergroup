@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centro AntiEstafas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Centro AntiEstafas</h1>
+    <p>Tu espacio seguro para aprender, prevenir y actuar frente a las estafas digitales</p>
+  </header>
+
+  <nav>
+    <button onclick="mostrarSeccion('inicio')">Inicio</button>
+    <button onclick="mostrarSeccion('educacion')">Aprende</button>
+    <button onclick="mostrarSeccion('test')">Test de Ciberseguridad</button>
+    <button onclick="mostrarSeccion('personal')">Test Personal</button>
+    <button onclick="mostrarSeccion('reporte')">Reportar Estafa</button>
+    <button onclick="mostrarSeccion('autoridades')">Contactar Autoridades</button>
+  </nav>
+
+  <main>
+    <section id="inicio" class="seccion activa">
+      <h2>Bienvenido</h2>
+      <p>En el Centro AntiEstafas encontrarás herramientas interactivas para identificar intentos de fraude digital, proteger tu información y conocer los canales de denuncia oficiales en Colombia.</p>
+      <div class="card">
+        <h3>¿Por qué existen las estafas digitales?</h3>
+        <p>Las estafas en línea aprovechan la confianza y la falta de precaución de los usuarios. Los delincuentes usan tácticas psicológicas, mensajes falsos y sitios web clonados para robar datos, dinero o identidad.</p>
+      </div>
+      <div class="card">
+        <h3>Objetivo del proyecto</h3>
+        <p>Promover la ciberpaz y la educación digital a través de herramientas simples, accesibles y confiables, ayudando a los ciudadanos a tomar decisiones seguras en internet.</p>
+      </div>
+    </section>
+
+    <section id="educacion" class="seccion">
+      <h2>Aprende sobre Ciberseguridad</h2>
+      <ul class="info-lista">
+        <li><strong>Phishing:</strong> correos o mensajes falsos que imitan empresas reales para robar información.</li>
+        <li><strong>Smishing:</strong> versiones de phishing enviadas por SMS o WhatsApp.</li>
+        <li><strong>Vishing:</strong> llamadas telefónicas fraudulentas para obtener datos personales.</li>
+        <li><strong>Ransomware:</strong> virus que bloquean tu equipo y piden dinero por liberarlo.</li>
+        <li><strong>Estafas en redes sociales:</strong> publicaciones falsas, ofertas engañosas o suplantación de identidad.</li>
+      </ul>
+      <p><strong>Consejo:</strong> Nunca hagas clic en enlaces sospechosos ni descargues archivos de desconocidos. Antes de compartir información, verifica la fuente.</p>
+    </section>
+
+    <section id="test" class="seccion">
+      <h2>Test de Ciberseguridad</h2>
+      <p>Responde 10 preguntas aleatorias para evaluar tu conocimiento sobre seguridad digital.</p>
+      <div id="testContainer"></div>
+      <button id="reiniciarTest">Reiniciar Test</button>
+      <p id="resultado"></p>
+    </section>
+
+    <section id="personal" class="seccion">
+      <h2>Test Personal AntiEstafa</h2>
+      <p>Evalúa si tus hábitos te ponen en riesgo frente a fraudes digitales.</p>
+      <div id="testPersonal"></div>
+      <button id="evaluarPersonal">Evaluar</button>
+      <p id="resultadoPersonal"></p>
+    </section>
+
+    <section id="reporte" class="seccion">
+      <h2>Reportar Estafa</h2>
+      <p><strong>Instrucciones:</strong></p>
+      <ul>
+        <li>1. Describe claramente lo ocurrido (qué pasó, cuándo y cómo).</li>
+        <li>2. No elimines evidencias: guarda correos, mensajes, números y capturas de pantalla.</li>
+        <li>3. No compartas contraseñas o datos personales sensibles.</li>
+        <li>4. Las autoridades se comunicarán según la información que proporciones.</li>
+      </ul>
+      <form id="formReporte">
+        <label>Nombre completo:</label>
+        <input type="text" required>
+        <label>Correo de contacto:</label>
+        <input type="email" required>
+        <label>Descripción del incidente:</label>
+        <textarea rows="5" required></textarea>
+        <button type="submit">Enviar reporte</button>
+      </form>
+      <p id="mensajeReporte"></p>
+    </section>
+
+    <section id="autoridades" class="seccion">
+      <h2>Contactar Autoridades</h2>
+      <p>En caso de emergencia o sospecha de estafa digital, comunícate con las autoridades competentes:</p>
+      <ul>
+        <li><strong>Teléfono de emergencias:</strong> 123</li>
+        <li><strong>Policía Nacional de Colombia:</strong> <a href="https://www.policia.gov.co/" target="_blank">www.policia.gov.co</a></li>
+        <li><strong>Centro Cibernético Policial:</strong> <a href="https://caivirtual.policia.gov.co/" target="_blank">caivirtual.policia.gov.co</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Centro AntiEstafas | Promoviendo la ciberpaz y la seguridad digital.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
